@@ -19,7 +19,7 @@
 @20   = ~已选择青少年版恋爱内容。~
 */
 
-@21   = ~已选择成人版恋爱内容 [Adult content]。~
+@21   = ~已选择成人版恋爱内容 [成人内容]。~
 @22   = ~请选择阿詹提斯友谊对话及恋爱对话间隔：~
 
 /*
@@ -50,7 +50,7 @@
 */
 
 @174  = ~为阿詹提斯家族盾牌安装BG(II):EE独有的BAM~
-@175  = ~本组件仅支持EE版。~
+@175  = ~本组件仅支持增强版。~
 @176  = ~需要先安装BG2阿詹提斯爵士队友MOD。~
 
 @177  = ~安装BG2阿詹提斯爵士跨MOD组件~
@@ -64,3 +64,5 @@
 
 /* numbers until @250 to be used here. */
 /* in case of added numbers here, remember to put a note into the game.tra (or use very high numbers, e.g. @5000. Note: @10000 and higher are journal entries.) */
+@184    = ~本 MOD 与此游戏不兼容。~
+@185    = ~在 EET 安装中，本 MOD 必须先于 EET_End 安装。~
